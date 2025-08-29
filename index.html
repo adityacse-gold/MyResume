@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Professional Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans leading-relaxed">
+
+  <!-- Navigation -->
+  <nav class="fixed w-full bg-white shadow-md z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#hero" class="text-2xl font-bold text-indigo-600 hover:text-indigo-800 transition">MyPortfolio</a>
+      <ul class="hidden md:flex space-x-8 text-gray-700">
+        <li><a href="#about" class="hover:text-indigo-600 transition">About</a></li>
+        <li><a href="#skills" class="hover:text-indigo-600 transition">Skills</a></li>
+        <li><a href="#projects" class="hover:text-indigo-600 transition">Projects</a></li>
+        <li><a href="#Achievement" class="hover:text-indigo-600 transition">Achievement</a></li>
+        <li><a href="#contact" class="hover:text-indigo-600 transition">Contact</a></li>
+      </ul>
+      <button id="menu-btn" class="md:hidden focus:outline-none">
+        <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <ul id="menu" class="hidden md:hidden flex flex-col space-y-4 px-6 pb-6 bg-white shadow-md">
+    <li><a href="#about" class="block py-2 hover:text-indigo-600 transition">About</a></li>
+    <li><a href="#skills" class="block py-2 hover:text-indigo-600 transition">Skills</a></li>
+    <li><a href="#projects" class="block py-2 hover:text-indigo-600 transition">Projects</a></li>
+    <li><a href="#Achievement" class="block py-2 hover:text-indigo-600 transition">Achievement</a></li>
+    <li><a href="#contact" class="block py-2 hover:text-indigo-600 transition">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-gradient-to-r from-indigo-600 to-indigo-400 text-white">
+    <h1 class="text-5xl md:text-6xl font-extrabold mb-4 animate-fadeInDown">Hi, I'm Aditya</h1>
+    <p class="text-xl md:text-2xl max-w-xl mb-8 animate-fadeInUp">A passionate developer crafting beautiful and performant web experiences.</p>
+    <a href="#projects" class="inline-block bg-white text-indigo-600 font-semibold px-8 py-3 rounded shadow hover:bg-indigo-50 transition animate-bounce">View My Work</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="max-w-4xl mx-auto py-20 px-6">
+    <h2 class="text-4xl font-bold mb-8 border-b-4 border-indigo-600 inline-block pb-2">About Me</h2>
+    <div class="flex flex-col md:flex-row items-center md:space-x-12">
+      <img src="Pi7_Passport_Photo.jpeg" alt="Aditya's Passport Photo" class="w-48 h-48 rounded-full shadow-lg mb-6 md:mb-0 object-cover" />
+      <div class="text-lg text-gray-700">
+        <p class="mb-4">I am a dedicated web developer with experience in building modern, responsive, and accessible websites. I enjoy turning ideas into reality using clean code and creative design.</p>
+        <p>My goal is to deliver professional websites that provide excellent user experiences and meet client needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="bg-white py-20 px-6">
+    <h2 class="text-4xl font-bold mb-8 border-b-4 border-indigo-600 inline-block pb-2 max-w-4xl mx-auto">Skills</h2>
+    <div class="max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-indigo-600">
+      <div class="skill-card p-6 bg-indigo-50 rounded shadow hover:scale-105 transform transition duration-300 cursor-default">
+        <h3 class="text-xl font-semibold mb-2">HTML</h3>
+        <p>Semantic markup & accessibility</p>
+      </div>
+
+      <div class="skill-card p-6 bg-indigo-50 rounded shadow hover:scale-105 transform transition duration-300 cursor-default">
+        <h3 class="text-xl font-semibold mb-2">CSS</h3>
+        <p>Responsive design & animations</p>
+      </div>
+
+      <div class="skill-card p-6 bg-indigo-50 rounded shadow hover:scale-105 transform transition duration-300 cursor-default">
+        <h3 class="text-xl font-semibold mb-2">Canva</h3>
+        <p>Graphic Design & UI/UX Design</p>
+      </div>
+
+      <div class="skill-card p-6 bg-indigo-50 rounded shadow hover:scale-105 transform transition duration-300 cursor-default">
+        <h3 class="text-xl font-semibold mb-2">Photoshop</h3>
+        <p>UI/UX Design </p>
+      </div>
+
+      <div class="skill-card p-6 bg-indigo-50 rounded shadow hover:scale-105 transform transition duration-300 cursor-default">
+        <h3 class="text-xl font-semibold mb-2">C#</h3>
+        <p>Web Development,Desktop Applications & Game Development </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="max-w-6xl mx-auto py-20 px-6">
+    <h2 class="text-4xl font-bold mb-8 border-b-4 border-indigo-600 inline-block pb-2">Projects</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="project-card bg-white rounded shadow p-6 hover:shadow-lg transition transform hover:-translate-y-1">
+        <h3 class="text-2xl font-semibold mb-2">Project One</h3>
+        <p class="text-gray-600 mb-4">A web app that does amazing things with modern technologies.</p>
+        <a href="#" class="text-indigo-600 hover:underline">View Details</a>
+      </div>
+      <div class="project-card bg-white rounded shadow p-6 hover:shadow-lg transition transform hover:-translate-y-1">
+        <h3 class="text-2xl font-semibold mb-2">Project Two</h3>
+        <p class="text-gray-600 mb-4">An innovative solution for a common problem using JavaScript.</p>
+        <a href="#" class="text-indigo-600 hover:underline">View Details</a>
+      </div>
+      <div class="project-card bg-white rounded shadow p-6 hover:shadow-lg transition transform hover:-translate-y-1">
+        <h3 class="text-2xl font-semibold mb-2">Project Three</h3>
+        <p class="text-gray-600 mb-4">A responsive website with smooth animations and great UX.</p>
+        <a href="#" class="text-indigo-600 hover:underline">View Details</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- achievement Section -->
+  <section id="Achievement" class="max-w-6xl mx-auto py-20 px-6">
+    <h2 class="text-4xl font-bold mb-8 border-b-4 border-indigo-600 inline-block pb-2">Achievement</h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="project-card bg-white rounded shadow p-6 hover:shadow-lg transition transform hover:-translate-y-1">
+        <h3 class="text-2xl font-semibold mb-2">ChatGPT for Cybersecurity</h3>
+        <p class="text-gray-600 mb-4">Certificate of Completion This is to certify that ChatGPT for Cybersecurity has successfully completed the course.</p>
+        <object data="8649510_89821131752922505965-cyber security.pdf" type="application/pdf" width="100%" height="300px">
+    <p>Your browser does not support PDFs. <a href="8649510_89821131752922505965-cyber security.pdf">Download the PDF</a></p>
+        </object>
+      </div>
+
+      <div class="project-card bg-white rounded shadow p-6 hover:shadow-lg transition transform hover:-translate-y-1">
+        <h3 class="text-2xl font-semibold mb-2">Android App LaunchPad </h3>
+        <p class="text-gray-600 mb-4">Certificate of Completion This is to certify that Android App LaunchPad Course has successfully completed the course.</p>
+        <object data="E-Certificate - ADITYA HITESH PARMAR.pdf" type="application/pdf" width="100%" height="300px">
+    <p>Your browser does not support PDFs. <a href="E-Certificate - ADITYA HITESH PARMAR.pdf">Download the PDF</a></p>
+        </object>
+      </div>
+
+      <div class="project-card bg-white rounded shadow p-6 hover:shadow-lg transition transform hover:-translate-y-1">
+        <h3 class="text-2xl font-semibold mb-2">ChatGPT for Cybersecurity</h3>
+        <p class="text-gray-600 mb-4">Certificate of Completion This is to certify that ChatGPT for Cybersecurity has successfully completed the course.</p>
+        <object data="8678660_89821131753368411677-introduction to cyber security..pdf" type="application/pdf" width="100%" height="300px">
+    <p>Your browser does not support PDFs. <a href="8678660_89821131753368411677-introduction to cyber security..pdf">Download the PDF</a></p>
+        </object>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-white py-20 px-6">
+    <h2 class="text-4xl font-bold mb-8 border-b-4 border-indigo-600 inline-block pb-2 max-w-4xl mx-auto">Contact Me</h2>
+    <form class="max-w-4xl mx-auto space-y-6" action="mailto:your.email@example.com" method="POST" enctype="text/plain">
+      <div>
+        <label for="name" class="block mb-2 font-semibold">Name</label>
+        <input type="text" id="name" name="name" required class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-600" />
+      </div>
+      <div>
+        <label for="email" class="block mb-2 font-semibold">Email</label>
+        <input type="email" id="email" name="email" required class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-600" />
+      </div>
+      <div>
+        <label for="message" class="block mb-2 font-semibold">Message</label>
+        <textarea id="message" name="message" rows="5" required class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-600"></textarea>
+      </div>
+      <button type="submit" class="bg-indigo-600 text-white font-semibold px-6 py-3 rounded hover:bg-indigo-700 transition">Send Message</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
